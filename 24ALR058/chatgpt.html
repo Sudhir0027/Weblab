@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Page</title>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<form onsubmit="login(event)">
+    <label>User name</label><br>
+    <input type="text" placeholder="User name" id="user"><br><br>
+
+    <label>Password</label><br>
+    <input type="password" placeholder="password" id="pass"><br><br>
+
+    <button type="submit">Login</button>
+</form>
+
+<script>
+function login(event) {
+    event.preventDefault(); // stop page refresh
+
+    var user = document.getElementById("user").value;
+    var pass = document.getElementById("pass").value;
+
+    if (user.length === 8 && pass === "1234") {
+        alert("Login Complete");
+    } else {
+        alert("Login Failed");
+    }
+}
+</script>
+
+</body>
+</html>
